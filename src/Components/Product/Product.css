@@ -1,0 +1,11 @@
+.button-div
+{  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+
+}
+.single-pro:hover .button-div
+{
+     opacity: 1;
+  visibility: visible;
+}
